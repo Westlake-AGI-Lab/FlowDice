@@ -6,7 +6,7 @@ Ruoyu Wang<sup>1,&#42;</sup>, Hao Zhong<sup>2,&#42;</sup>, Yanming Yang<sup>1</s
 <sup>1</sup> AGI Lab, Westlake University · <sup>2</sup> Zhejiang University<br>
 <sub>&#42; Equal contribution · † Corresponding author</sub>
 
-[Method](#method) · [Results](#drawbench-results) · [Setup](#setup) · [Training](#training) · [Evaluation](#evaluation) · [Acknowledgements](#acknowledgements) · [Citation](#citation)
+[**arXiv:2612.38514**](https://arxiv.org/abs/2612.38514) · [Method](#method) · [Results](#drawbench-results) · [Setup](#setup) · [Training](#training) · [Evaluation](#evaluation) · [Acknowledgements](#acknowledgements) · [Citation](#citation)
 
 FlowDice aligns a text-to-image flow model **using forward passes alone**. Given the same prompt and initial noise, it generates two images with opposite weight perturbations. The difference in their rewards tells the model which way to move. Searching along pretrained singular vectors makes this practical with a few dozen probe pairs per update.
 
@@ -240,14 +240,17 @@ We thank the authors and contributors who shared the code, models and data that 
 
 ## Citation
 
-If you use FlowDice in your research, please cite our work.
+If you use FlowDice in your research, please cite [our paper](https://arxiv.org/abs/2612.38514).
 
 ```bibtex
-@misc{wang2026flowdice,
-  title  = {Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models},
-  author = {Wang, Ruoyu and Zhong, Hao and Yang, Yanming and Tian, Jiahao and Shen, Chunhua and Zhang, Chi},
-  year   = {2026},
-  url    = {https://github.com/Westlake-AGI-Lab/FlowDice}
+@misc{wang2026rollingdiceparameterspace,
+  title={Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models},
+  author={Ruoyu Wang and Hao Zhong and Yanming Yang and Jiahao Tian and Chunhua Shen and Chi Zhang},
+  year={2026},
+  eprint={2612.38514},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.38514}
 }
 ```
 

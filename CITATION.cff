@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use FlowDice in your research, please cite the paper below."
+title: FlowDice
+type: software
+repository-code: "https://github.com/Westlake-AGI-Lab/FlowDice"
+authors:
+  - given-names: Ruoyu
+    family-names: Wang
+  - given-names: Hao
+    family-names: Zhong
+  - given-names: Yanming
+    family-names: Yang
+  - given-names: Jiahao
+    family-names: Tian
+  - given-names: Chunhua
+    family-names: Shen
+  - given-names: Chi
+    family-names: Zhang
+preferred-citation:
+  type: article
+  title: "Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models"
+  authors:
+    - given-names: Ruoyu
+      family-names: Wang
+    - given-names: Hao
+      family-names: Zhong
+    - given-names: Yanming
+      family-names: Yang
+    - given-names: Jiahao
+      family-names: Tian
+    - given-names: Chunhua
+      family-names: Shen
+    - given-names: Chi
+      family-names: Zhang
+  journal: "arXiv preprint arXiv:2612.38514"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.38514"
